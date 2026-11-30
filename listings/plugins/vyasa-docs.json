@@ -257,7 +257,7 @@
     {
       "version": "0.1.18",
       "url": "https://marketplace.vyasa.site/packages/vyasa-docs-0.1.18.vyplugin",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "9adba96f7719d156376c05fa04455fbc738c5daedad66883a8946943e0afbff2",
       "min_host_api": 2,
       "capabilities": [
         "assets:script",
@@ -270,7 +270,8 @@
         "net:fetch:raw.githubusercontent.com",
         "tasks:extended"
       ],
-      "released_at": "2026-11-30"
+      "released_at": "2026-11-30",
+      "signature": "3104b36c87dd4cf016d19b72274711eb5f37a4a369173903e069cc26a1f61b6eb8e6da40ac848b3417136230e7804fd652e5118140b942ec81fffd1ab40bbf0a"
     }
   ]
 }
