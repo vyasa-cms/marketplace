@@ -272,6 +272,25 @@
       ],
       "released_at": "2026-11-30",
       "signature": "3104b36c87dd4cf016d19b72274711eb5f37a4a369173903e069cc26a1f61b6eb8e6da40ac848b3417136230e7804fd652e5118140b942ec81fffd1ab40bbf0a"
+    },
+    {
+      "version": "0.1.19",
+      "url": "https://marketplace.vyasa.site/packages/vyasa-docs-0.1.19.vyplugin",
+      "sha256": "<filled in by tools/sign.py stamp>",
+      "min_host_api": 2,
+      "capabilities": [
+        "assets:script",
+        "db:publish:posts",
+        "entries:sync",
+        "kv:read",
+        "kv:write",
+        "log:write",
+        "net:fetch:api.github.com",
+        "net:fetch:raw.githubusercontent.com",
+        "tasks:extended"
+      ],
+      "released_at": "2026-12-19",
+      "signature": "<filled in by tools/sign.py stamp>"
     }
   ]
 }
